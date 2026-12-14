@@ -1,0 +1,7 @@
+metric,test_gm,ref_gm,ratio_pct,ci90_low_pct,ci90_high_pct,bioequivalent
+D10_um,3.8514,3.3094,116.38,114.16,118.64,True
+D50_um,7.0607,5.2045,135.67,130.88,140.63,False
+D90_um,13.468,9.1318,147.49,142.83,152.3,False
+Span,1.3618,1.1183,121.77,117.37,126.34,False
+mean_circularity,0.94863,0.98514,96.294,96.035,96.553,True
+mean_aspect_ratio,1.3327,1.2058,110.52,109.72,111.33,True
